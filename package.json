@@ -9,10 +9,21 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@expo/metro-runtime": "~5.0.4",
+    "cors": "^2.8.5",
     "expo": "~53.0.17",
+    "expo-av": "~15.1.7",
+    "expo-linear-gradient": "~14.1.5",
+    "expo-speech": "~13.1.7",
     "expo-status-bar": "~2.2.3",
+    "express": "^5.1.0",
+    "fast-xml-parser": "^5.2.5",
+    "node-fetch": "^3.3.2",
     "react": "19.0.0",
-    "react-native": "0.79.5"
+    "react-dom": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-web": "^0.20.0",
+    "@react-native-async-storage/async-storage": "2.1.2"
   },
   "devDependencies": {
     "@babel/core": "^7.20.0"
